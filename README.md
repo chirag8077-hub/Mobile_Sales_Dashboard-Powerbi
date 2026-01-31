@@ -12,8 +12,8 @@ A comprehensive Power BI business intelligence solution that transforms raw Exce
 - [Method](#method)
 - [Key Insights](#key-insights)
 - [Dashboard](#dashboard)
-- [Result and Conclusion](#result-and-conclusion)
-- [Author and Contact](#author-and-contact)
+- [Result](#result)
+- [Author](#author)
 
 ---
 
@@ -37,10 +37,11 @@ The business lacked a centralized system to monitor sales targets and customer f
 - **Key Metrics:**  
   - Total Sales (₹769M)  
   - Average Price  
-  - Customer Ratings  
+  - Customer Ratings 
+  - Total Quantity 
 
 ### Raw Data Preview
-![Raw Data Screenshot](iamges/data_preview.png)
+![Raw Data Screenshot](images/data_preview.png)
 
 ---
 
@@ -79,11 +80,12 @@ The business lacked a centralized system to monitor sales targets and customer f
 The Power BI dashboard provides a visual breakdown of sales goals, geographic distribution, and performance metrics.
 
 ### Main Dashboard View
-![Mobile Sales Dashboard](iamges/dashboard.png)
+![Mobile Sales Dashboard](images/dashboard.png)
+
 
 ---
 
-## Result and Conclusion
+## Result
 This project transformed raw sales data into **actionable business insights**.  
 Stakeholders can now:
 
@@ -94,8 +96,9 @@ Stakeholders can now:
 
 ---
 
-## Contact
-- **Chirag Sharma**   
-- **GitHub:** [https://github.com/chirag8077-hub](https://github.com/chirag8077-hub)  
-- **LinkedIn:** www.linkedin.com/in/chirag-sharma-10607a247  
-- **Email:** chiri8077@gmail.com
+## Author 
+**Chirag Sharma** 
+
+[GitHub](https://github.com/chirag8077-hub)  
+[LinkedIn](https://www.linkedin.com/in/chirag-sharma-10607a247)  
+[Email](mailto:chiri8077@gmail.com)
